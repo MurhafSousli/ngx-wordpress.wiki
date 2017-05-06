@@ -37,7 +37,7 @@ ___
 #### Get a single post by slug
 
 ```html
-<div class="single-post" [wpCollection]="endpoint" [wpArgs]="{slug: 'hello-world'}" (wpResponse)="post = $event.data[0]">
+<div wpCollection="posts" [wpArgs]="{slug: 'hello-world'}" (wpResponse)="post = $event.data[0]">
      {{post?.title?.rendered}}
 </div>
 ```
