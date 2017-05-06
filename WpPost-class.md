@@ -22,7 +22,7 @@ ___
  - Without **WpPost**
 
 ```html
-<div wpModel="posts" [wpId]="3128" [wpArgs]="{ _embed: true }" (wpResponse)="onWpResponse($event)">
+<div wpModel="posts" [wpId]="3128" [wpArgs]="{ _embed: true }" (wpResponse)="post = $event.data">
 
   <h3>{{post?.title?.rendered}}<h3>
 
@@ -34,7 +34,7 @@ ___
  - with **WpPost**
 
 ```ts
-<div wpModel="posts" [wpId]="3128" [wpArgs]="{ _embed: true }" (wpResponse)="onWpResponse($event)">
+<div wpModel="posts" [wpId]="3128" [wpArgs]="{ _embed: true }" (wpResponse)="post = $event.data">
 
   <h3>{{post?.title()}}<h3>
 
