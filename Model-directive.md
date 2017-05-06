@@ -27,7 +27,7 @@ ___
 Get a single post by ID with a *loading* indicator
 
 ```html
-<div wpCollection="posts" [wpId]="3128" [wpArgs]="args"
+<div wpModel="posts" [wpId]="3128" [wpArgs]="args"
     (wpResponse)="onWpResponse($event)" (wpLoading)="loading = $event">
 
   <div *ngIf="post">
