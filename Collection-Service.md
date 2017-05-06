@@ -9,18 +9,18 @@ Use **WpService** to get a collection of posts, here is a basic example
      });
   }
 ```
-#### Collection Service Options:
+### Collection Service Options:
 
 ```ts
- const collection = <CollectionService>this.wp.collection().endpoint(endpoint);
+ collection = <CollectionService>this.wp.collection().endpoint(endpoint);
 
- collection.posts().get(args)  // get a new collection of posts
- collection.posts().more()     // get next page combined with previous ones
- collection.posts().next()     // get next page
- collection.posts().prev()     // get prev page 
+ collection.get(args)  // get a new collection of posts
+ collection.more()     // get next page combined with previous ones
+ collection.next()     // get next page
+ collection.prev()     // get prev page 
 ```
 
-Advanced Example
+### Advanced Example
 
 ```ts
   constructor(public wp: WpService) { }
@@ -45,7 +45,7 @@ Advanced Example
   }
 ```
 
-#### Note:
+### Note:
 
 ```ts
 // These are the same
