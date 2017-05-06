@@ -49,17 +49,12 @@ There is two options for getting resources in WordPress API, **Collection** and 
 
 #### Getting data
 
-This library offers 2 options: 
+This library offers 2 options for both **Collection** and **Model**: 
 
- - Get data right from the template using the **directive** (Recommended)
- - Get data using the **service**
-
-You can use the directive or the service. 
-
- - Getting collection of items using [CollectionDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive) or [WpService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-service)
- - Getting single item by id using [ModelDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive) or [WpService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
+ - Getting collection of items using [CollectionDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive) or [CollectionService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-service)
+ - Getting single item by id using [ModelDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive) or [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
 
 #### Posting data
 
-Use [WpService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
+See [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
 
