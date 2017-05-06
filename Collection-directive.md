@@ -11,7 +11,7 @@ We just got a collection of posts!
 
 > Collection directive fires the request when `WpArgs` is set, and it will fire a new request every time we change it.
 ___
-#### Collection Directive Options:
+### Collection Directive Options:
 
 - `[wpCollection]` desired endpoint, *read more [Endpoints chapter]()*
 
@@ -33,7 +33,7 @@ this.wpCollection.prev();     // get prev page
 ```
 Using any of these functions will result into a new response in `(wpResponse)`, and the template will be updated automatically.
 ___
-#### Get a single post by slug
+### Get a single post by slug
 
 ```html
 <div wpCollection="posts" [wpArgs]="{slug: 'hello-world'}" (wpResponse)="post = $event.data[0]">
@@ -41,7 +41,7 @@ ___
 </div>
 ```
 ___
-#### Advanced Example:
+### Advanced Example:
 
 Get a collection of posts with a *loading* indicator and a *load more* button
 
