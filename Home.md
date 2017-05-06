@@ -43,7 +43,7 @@ There is two options for getting resources in WordPress API, **Collection** and 
 
  - Model is used to:
    - Get a single item by **ID**.
-   - Post a new item by **ID**.
+   - Add a new item.
    - Delete an item by **ID**.
    - Update an existing item by **ID**.
 
