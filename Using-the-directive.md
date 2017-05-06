@@ -1,42 +1,31 @@
-# Collection Directive
+## Collection Directive
 
 Use this directive to get a collection of data (posts, pages, categories...) 
 
 Check this out
 ```
-<div class="posts-list" [wpCollection]="endpoint" [wpArgs]="args" (wpResponse)="res = $event">
+<ul wpCollection="posts" [wpArgs]="{ }" (wpResponse)="res = $event">
 
-   <div class="posts" *ngFor="let post of res.data"> {{ post.title.rendered }} </div>
+   <li *ngFor="let post of res.data"> {{ post.title.rendered }} </li>
 
-</div>
-
-endpoint = WpEndpoint.posts; 
-args = { _embed: true } 
+</ul>
 ```
+You just got a collection of posts 😃
+
+`WpCollection` will fire the request when `WpArgs` is set, and it will fire a new request when it changes.
 
 ### `WpCollection` Directive Options
 
-- `[wpCollection]` the endpoint, read more [Endpoints chapter]()
+- `[wpCollection]` the endpoint, *read more [Endpoints chapter]()*
 
-- `[wpArgs]` the query arguments, read more [Query arguments chapter]()
+- `[wpArgs]` the query arguments, *read more [Query arguments chapter]()*
 
-- `(wpResponse)` the response for the query, `$event": {data, pagination, error}` [Response chapter]()
+- `(wpResponse)` the response for the query, `$event": {data, pagination, error}` *read more [Response chapter]()*
 
 - `(wpLoading)` the loading state, `$event: boolean`
 
 - Use the `@ViewChild(CollectionDirective)` to access to that specific directive functions e.g. `get()`, `more()`, `prev()`, `next()` 
 
-<a name="collectionDir">
-
-**For collection:**
-
-```ts
-<div class="feed" [wpCollection]="postsEndpoint" [wpArgs]="postsArgs" (wpResponse)="posts = $event.data">
-    <ul>
-      <li *ngFor="let post of posts">{{post.title.rendered}}</li>
-    </ul>
-</div>
-```
 See [Directive Collection usage](https://gist.github.com/MurhafSousli/063e4a374ddf0f7fb87ece5e463c9071) in depth.
 
 
