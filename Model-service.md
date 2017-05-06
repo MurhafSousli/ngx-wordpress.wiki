@@ -13,7 +13,15 @@ ___
 ### Model Service Options:
 
 ```ts
- model = <ModelService>wp.model().endpoint(endpoint);
+//get a single post by id
+wp.model().posts().get(id, args?)  // get a single post by id, query arguments is optional
 
- model.get(id, args?)  // get a single post by id, query arguments is optional
+//add new post
+wp.model().posts().add(body);
+
+//update post by id
+wp.model().posts().update(id, body);
+
+//delete post by id
+wp.model().posts().delete(id);
 ```
