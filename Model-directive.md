@@ -57,7 +57,7 @@ Get a single post by ID with a *loading* indicator
     }
  }
 ```
-We can still do better, check [WpPost Chapter]()
+Once you get this, check [WpPost Chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/WpPost-class)
 
 ___
 ### NOTE
