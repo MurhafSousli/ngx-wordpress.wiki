@@ -3,7 +3,7 @@
   <h1 align="center">Angular WordPress Module</h1>
 </p>
 
-This library is designed to make it easy for your Angular application to request specific resources from a WordPress install.
+This library is designed to make it easy for your Angular app to request specific resources from a WordPress site.
 
 ___
 
@@ -32,7 +32,34 @@ imports: [
   ]
 })
 ```
-Now you have the module points to your WordPress site, and it has 2 options for getting the data: 
+Now the module points to your WordPress site
 
- - Get the data right from the template using a **Directive** (Recommended)
- - Get the data using the service
+___
+There is two options for getting resources in WordPress API, **Collection** and **Model**
+
+ - Collection is used to:
+   - Get an array of items.
+   - Get a single post by slug.
+
+ - Model is used to:
+   - Get a single item by **ID**.
+   - Post a new item by **ID**.
+   - Delete an item by **ID**.
+   - Update an existing item by **ID**.
+
+#### Getting data
+
+This library offers 2 options: 
+
+ - Get data right from the template using the **directive** (Recommended)
+ - Get data using the **service**
+
+You can use the directive or the service. 
+
+ - Getting collection of items using [CollectionDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive) or [WpService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-service)
+ - Getting single item by id using [ModelDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive) or [WpService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
+
+#### Posting data
+
+Use [WpService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
+
