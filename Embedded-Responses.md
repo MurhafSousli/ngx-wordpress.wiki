@@ -1,5 +1,5 @@
-Usually when displaying a post, you want to display post's featured image, categories, tags, author and comments. 
-But the normal post response has only the Id references which you will have to request each one of them individually.
+Usually we display a post, you want to display its featured image, categories, tags, author and comments. 
+But by default WP API returns only the Id references for these properties, and you will have to request each one of them individually.
 
 Embedded responses are very useful to reduce the amount of HTTP requests. you will get all the information you need in one response.
 
