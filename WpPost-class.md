@@ -1,4 +1,4 @@
-`WpPost` class is used to ease access a post properties, specially for getting the featured image
+**WpPost **class is used to ease access a post properties, specially for getting the featured image
 
 ```
 id()                        **  post id     
@@ -31,7 +31,7 @@ ___
 
 </div>
 ```
- - with **WpPost**
+ - With **WpPost**
 
 ```ts
 <div wpModel="posts" [wpId]="3128" [wpArgs]="{ _embed: true }" (wpResponse)="post = $event.data">
