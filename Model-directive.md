@@ -2,7 +2,9 @@ Use this directive to get a single item of an endpoint (posts, pages, categories
 
 ```html
 <div wpModel="posts" [wpId]="14" (wpResponse)="post = $event.data[0]">
+
   {{post?.title?.rendered}}
+
 </div>
 ```
 We just got a single post by ID
@@ -11,11 +13,11 @@ We just got a single post by ID
 ___
 #### Model Directive Options:
 
-- `[wpModel]` desired endpoint, *read more [Endpoints chapter]()*
+- `[wpModel]` desired endpoint, *read more [Endpoints chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Endpoints)*
 
 - `[wpId]` item's ID
 
-- `[wpArgs]` query arguments, *read more [Query arguments chapter]()*
+- `[wpArgs]` query arguments, *read more [Query arguments chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Query-Arguments)*
 
 - `(wpResponse)` response, `$event": {data, pagination, error}`, *read more [Response chapter]()*
 
