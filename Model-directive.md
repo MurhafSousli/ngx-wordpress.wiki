@@ -6,6 +6,8 @@ Use this directive to get a single item of an endpoint (posts, pages, categories
 </div>
 ```
 We just got a single post by ID
+
+> The model directive fires the request when `wpId` is set, and it will fire a new request every time we change it.
 ___
 #### Model Directive Options:
 
