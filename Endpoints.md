@@ -1,7 +1,5 @@
 After selecting the type of response (`Collection` or `Model`), we need to select the endpoint.
 
-if you are using the service
-
 ```ts
 // These are the same
 this.wp.collection().posts()
