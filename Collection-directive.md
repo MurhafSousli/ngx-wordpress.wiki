@@ -9,7 +9,7 @@ Use this directive to get a collection of an endpoint (posts, pages, categories.
 ```
 We just got a collection of posts!
 
-> `WpCollection` fires the request when `WpArgs` is set, and it will fire a new request every time we change it.
+> Collection directive fires the request when `WpArgs` is set, and it will fire a new request every time we change it.
 ___
 #### Collection Directive Options:
 
