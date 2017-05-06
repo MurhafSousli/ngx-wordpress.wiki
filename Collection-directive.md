@@ -44,7 +44,7 @@ ___
 ___
 #### Advanced Example:
 
-Get a collection of posts with a *loading spinner* and a *load more* button
+Get a collection of posts with a *loading* indicator and a *load more* button
 
 ```html
 <div wpCollection="posts" [wpArgs]="args" (wpResponse)="onWpResponse($event)" (wpLoading)="loading = $event">
@@ -55,7 +55,7 @@ Get a collection of posts with a *loading spinner* and a *load more* button
       
   <button (click)="wpCollection.more()">Load more</button>
 
-  <div class="spinner" *ngIf="loading">Loading...</div>
+  <div *ngIf="loading">Loading...</div>
 </div>
 ```
 ```ts
