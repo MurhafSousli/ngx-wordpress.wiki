@@ -1,18 +1,18 @@
 Use this directive to get a collection of an endpoint (posts, pages, categories...etc), here is a basic example
 
-```
+```html
 <ul wpCollection="posts" [wpArgs]="{ }" (wpResponse)="res = $event">
 
    <li *ngFor="let post of res.data"> {{ post.title.rendered }} </li>
 
 </ul>
 ```
-You just got a collection of posts 🎉
+We just got a collection of posts!
 
-`WpCollection` will fire the request when `WpArgs` is set, and it will fire a new request when it changes.
+`WpCollection` fires the request when `WpArgs` is set, and it will fire a new request every time we change it.
 
 ___
-#### `WpCollection` Directive Options
+#### Collection Directive Options:
 
 - `[wpCollection]` desired endpoint, *read more [Endpoints chapter]()*
 
@@ -22,7 +22,7 @@ ___
 
 - `(wpLoading)` loading state, `$event: boolean`
 
-To get a new response, simply change the `wpArgs`, moreover this directive has 4 functions that makes it even easier for getting collections
+moreover this directive has 4 functions that makes it even easier to deal with a collection of posts
 
 ```ts
 @ViewChild(CollectionDirective) wpCollection;
@@ -33,5 +33,52 @@ this.wpCollection.next();     // get next page
 this.wpCollection.prev();     // get prev page 
 ```
 Using any of these functions will result into a new response in `(wpResponse)`, and the template will be updated automatically.
+___
+#### Get a single post by slug
 
-See [Directive Collection usage](https://gist.github.com/MurhafSousli/063e4a374ddf0f7fb87ece5e463c9071) in depth.
+```html
+<div class="single-post" [wpCollection]="endpoint" [wpArgs]="{slug: 'hello-world'}" (wpResponse)="post = $event.data[0]">
+     {{post?.title?.rendered}}
+</div>
+```
+___
+#### Advanced Example:
+
+Get a collection of posts with a *loading spinner* and a *load more* button
+
+```html
+<div wpCollection="posts" [wpArgs]="args" (wpResponse)="onWpResponse($event)" (wpLoading)="loading = $event">
+
+  <ul>
+      <li *ngFor="let post of posts">{{post.title()}}</li>
+  </ul>
+      
+  <button (click)="wpCollection.more()">Load more</button>
+
+  <div class="spinner" *ngIf="loading">Loading...</div>
+</div>
+```
+```ts
+ @ViewChild(CollectionDirective) wpCollection;
+ posts;
+ args = {
+    per_page: 5,
+    _embed: true
+ };
+
+ /** Handle WP Response */
+ onWpResponse(res) {
+    if (res) {
+      if (res.error) {
+        console.log('[WP posts response]:', res.error);
+      }
+      if(!res.data.length){
+        console.log('[WP posts response]: Empty response!');
+      }
+      if (res.data) {
+        this.posts = res.data;
+      }
+    }
+ }
+```
+We can still do better, check [WpPost Chapter]() I will put more advanced examples in the future!
