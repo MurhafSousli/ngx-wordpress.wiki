@@ -21,7 +21,7 @@ ___
 
 - `(wpLoading)` loading state, `$event: boolean`
 
-moreover this directive has 4 functions that makes it even easier to deal with a collection of posts
+moreover this directive has 4 functions for pagination:
 
 ```ts
 @ViewChild(CollectionDirective) wpCollection;
@@ -31,7 +31,7 @@ this.wpCollection.more();     // get next page combined with previous ones
 this.wpCollection.next();     // get next page
 this.wpCollection.prev();     // get prev page 
 ```
-Using any of these functions will result into a new response in `(wpResponse)`, and the template will be updated automatically.
+Using any of these functions will result into a new response in `(wpResponse)`.
 ___
 ### Get a single post by slug
 
