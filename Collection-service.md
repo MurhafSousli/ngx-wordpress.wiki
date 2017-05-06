@@ -9,6 +9,7 @@ Use **WpService** to get a collection of posts, here is a basic example
      });
   }
 ```
+___
 ### Collection Service Options:
 
 ```ts
@@ -19,7 +20,7 @@ Use **WpService** to get a collection of posts, here is a basic example
  collection.next()     // get next page
  collection.prev()     // get prev page 
 ```
-
+___
 ### Advanced Example
 
 ```ts
