@@ -1,4 +1,4 @@
-Use this directive to get a single item of an endpoint (posts, pages, categories...) by **ID** 
+Use this directive to get a single item (posts, pages, categories...) by **ID** 
 
 ```html
 <div wpModel="posts" [wpId]="14" (wpResponse)="post = $event.data[0]">
