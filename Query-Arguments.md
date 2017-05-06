@@ -1,6 +1,7 @@
-Please check (Official WP Query Arguments)[https://codex.wordpress.org/Class_Reference/WP_Query#Parameters] for your custom query
+Please check [Official WP Query Arguments](https://codex.wordpress.org/Class_Reference/WP_Query#Parameters) to create a custom query.
 
 Here is an example of getting posts for a sidebar
+
  - only 3 posts 
  - only posts from last month
  - only posts from specific categories
@@ -20,3 +21,7 @@ Here is an example of getting posts for a sidebar
  'filter[post__not_in]': [this.post.id()]
 }
 ```
+
+### Note
+
+To use `filter` you need to install and activate [rest-filter plugin](https://github.com/WP-API/rest-filter) (created by the official WP API team)
