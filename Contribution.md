@@ -1,9 +1,9 @@
-I need your help to write testing files
+1. Fork the repo
+2. Install dependencies `npm install`
+3. Build `gulp build`
 
- - Fork the repo
- - Install dependencies `npm install`
- - Build and test `gulp build`
- 
+This library needs to have testing files, who can help?
+
 ## WpService Summary
 
 ```
