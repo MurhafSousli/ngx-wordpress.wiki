@@ -14,6 +14,6 @@ There is two options for getting resources in WordPress API, **Collection** and 
 
 [Model Directive](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive) | [Model Service](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
 
-This library also offers two ways to get **Collection** and **Model** 
+___
 
 _It is up to you whether you like to use the directive or the service, I personally use the directive since I can get the data from the template also the `loading` output is very helpful, but both ways are straight forward_
