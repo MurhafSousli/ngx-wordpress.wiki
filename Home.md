@@ -47,14 +47,18 @@ There is two options for getting resources in WordPress API, **Collection** and 
    - Delete an item by **ID**.
    - Update an existing item by **ID**.
 
-#### Getting data
+## Getting data
 
 This library offers 2 options for both **Collection** and **Model**: 
 
- - Getting collection of items using [CollectionDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive) or [CollectionService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-service)
- - Getting single item by id using [ModelDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive) or [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
+ - get collection of items (posts, pages, categories ..etc)
+   - using [CollectionDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive)
+   - using [CollectionService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-service)
+ - Getting single item by id
+   - using [ModelDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive)
+   - using [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
 
-#### Posting data
+## Posting data
 
 See [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
 
