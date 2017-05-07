@@ -27,7 +27,7 @@ ___
   constructor(public wp: WpService) { }
 
   ngOnInit() {
-     // create instance of `CollectionService` so you can use it again for getting more posts. 
+     // Get an instance of `CollectionService` so you can use it more than once. 
      this.collection = <CollectionService>this.wp.collection().endpoint(endpoint);
   }
 
@@ -40,19 +40,10 @@ ___
 
   more() {
      this.collection.more().subscribe((res: CollectionResponse) => {
-        // res.data here is combined with any previous posts requests
+        // res.data here is combined with any previous data
         // ... 
      });
   }
-```
-
-### Note:
-
-```ts
-// These are the same
- this.wp.collection().posts().get(args)
- this.wp.collection().endpoint('posts').get(args)
- this.wp.collection().endpoint('/wp-json/wp/v2/posts/').get(args)
 ```
 
 
