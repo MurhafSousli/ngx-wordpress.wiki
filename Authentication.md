@@ -4,8 +4,8 @@ Install and activate [Basic-Auth Plugin](https://github.com/WP-API/Basic-Auth)
 
 ```ts
 this.wpService.auth().basic('username', 'password')
-  .subscribe((userr: WpUser) => {
-     console.log(user);
+  .subscribe((user: WpUser) => {
+     // ...
   });
 ```
 
@@ -13,7 +13,7 @@ this.wpService.auth().basic('username', 'password')
 
 ```ts
 this.wpService.auth().cookies()
-  .subscribe((userr: WpUser) => {
-     console.log(loggedInUser);
+  .subscribe((user: WpUser) => {
+     // ...
   });
 ```
