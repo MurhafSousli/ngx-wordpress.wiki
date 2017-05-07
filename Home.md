@@ -32,33 +32,5 @@ imports: [
   ]
 })
 ```
-Now the module points to your WordPress site
-
-___
-There is two options for getting resources in WordPress API, **Collection** and **Model**
-
- - Collection is used to:
-   - Get an array of items.
-   - Get a single post by slug.
-
- - Model is used to:
-   - Get a single item by **ID**.
-   - Add a new item.
-   - Delete an item by **ID**.
-   - Update an existing item by **ID**.
-
-## Getting data
-
-This library offers 2 options for both **Collection** and **Model**: 
-
- - get collection of items (posts, pages, categories ..etc)
-   - using [CollectionDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive)
-   - using [CollectionService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-service)
- - Getting single item by id
-   - using [ModelDirective](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-directive)
-   - using [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
-
-## Posting data
-
-See [ModelService](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model-service)
+Now the module points to your WordPress site.
 
