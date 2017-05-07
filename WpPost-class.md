@@ -1,4 +1,4 @@
-**WpPost** class is used to ease access a post properties, specially for getting the featured image
+**WpPost** class is used to ease access a post properties
 
 ```
 id()                        **  post id     
