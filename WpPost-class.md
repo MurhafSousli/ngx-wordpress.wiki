@@ -16,7 +16,7 @@ author()                    **  post author object (WpUser)
 featuredMedia()             **  post featured image id
 featuredImage(size)         **  get featured image by size, ("full", large", "medium") or 
                                 any other available size in WP
-get(propertyName)            **  get any property by name
+get(propertyName)           **  get any property by name
 ```
 ___
  - Without **WpPost**
