@@ -4,4 +4,4 @@ If you identify any errors in the library, or have an idea for an improvement, p
 
 ### Contribution
 
-I need your help to write the testing files, if you are interested please check the [contribution chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Contribution)
+If you are interested in contributing to this project, please check the [contribution chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Contribution)
