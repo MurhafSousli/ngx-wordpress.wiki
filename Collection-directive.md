@@ -1,4 +1,4 @@
-Use this directive to get a collection of an endpoint (posts, pages, categories...etc), here is a basic example
+Use this directive to get a collection of (posts, pages, categories...etc), here is a basic example
 
 ```html
 <ul wpCollection="posts" [wpArgs]="{ }" (wpResponse)="res = $event">
