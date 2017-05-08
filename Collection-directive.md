@@ -13,11 +13,11 @@ We just got a collection of posts!
 ___
 ### Collection Directive Options:
 
-- `[wpCollection]` desired endpoint, *read more [Endpoints chapter]()*
+- `[wpCollection]` desired endpoint, *read more [Endpoints chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Endpoints)*
 
-- `[wpArgs]` query arguments, *read more [Query arguments chapter]()*
+- `[wpArgs]` query arguments, *read more [Query arguments chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Query-Arguments)*
 
-- `(wpResponse)` response, `$event": {data, pagination, error}`, *read more [Response chapter]()*
+- `(wpResponse)` response, `$event": {data, pagination, error}`
 
 - `(wpLoading)` loading state, `$event: boolean`
 
@@ -80,4 +80,4 @@ Get a collection of posts with a *loading* indicator and a *load more* button
     }
  }
 ```
-We can still do better, check [WpPost Chapter]() I will put more advanced examples in the future!
+We can still do better, check [WpPost Chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/WpPost-class) I will put more advanced examples in the future!
