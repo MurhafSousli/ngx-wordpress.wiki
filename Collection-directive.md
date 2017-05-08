@@ -80,4 +80,4 @@ Get a collection of posts with a *loading* indicator and a *load more* button
     }
  }
 ```
-We can still do better, check [WpPost Chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/WpPost-class) I will put more advanced examples in the future!
+We can still do better, check [WpPost Chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/WpPost-class)
