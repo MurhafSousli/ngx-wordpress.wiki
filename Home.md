@@ -11,14 +11,14 @@ ___
 [![Build Status](https://travis-ci.org/MurhafSousli/ngx-wordpress.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-wordpress)
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
-## Getting started
+## Installation
 
 Install it with npm
 
 `npm install --save ngx-wordpress`
 
 
-## Usage
+## Getting started
 
 Import **WordpressModule** in the root module
 
