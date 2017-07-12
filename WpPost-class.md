@@ -1,4 +1,4 @@
-**WpPost** class is used to ease access a post properties
+Use **WpPost** class to access all properties
 
 ```
 id()                        **  post id     
