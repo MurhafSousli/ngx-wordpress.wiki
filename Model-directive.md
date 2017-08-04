@@ -1,7 +1,7 @@
 Use this directive to get a single item (posts, pages, categories...) by **ID** 
 
 ```html
-<div wpModel="posts" [wpId]="14" (wpResponse)="post = $event.data[0]">
+<div wpModel="posts" [wpId]="14" (wpResponse)="post = $event.data">
 
   {{post?.title?.rendered}}
 
