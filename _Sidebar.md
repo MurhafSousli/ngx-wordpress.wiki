@@ -5,3 +5,4 @@
 5. [Query](https://github.com/MurhafSousli/ngx-wordpress/wiki/Query)
 6. [Authentication](https://github.com/MurhafSousli/ngx-wordpress/wiki/Authentication)
 7. [Photon](https://github.com/MurhafSousli/ngx-wordpress/wiki/Photon)
+8. [Filters](https://github.com/MurhafSousli/ngx-wordpress/wiki/Filters)
