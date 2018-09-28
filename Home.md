@@ -3,34 +3,35 @@
   <h1 align="center">Angular WordPress Module</h1>
 </p>
 
-This library is designed to make it easy for your Angular app to request specific resources from a WordPress site.
-
-___
-
-[![npm](https://img.shields.io/npm/v/ngx-wordpress.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/ngx-wordpress)
-[![Build Status](https://travis-ci.org/MurhafSousli/ngx-wordpress.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-wordpress)
+[![npm](https://img.shields.io/npm/v/@ngx-wordpress/core.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/@ngx-wordpress/core)
+[![Travis branch](https://travis-ci.org/MurhafSousli/ngx-wordpress.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-wordpress)
+[![npm](https://img.shields.io/npm/dt/@ngx-wordpress/core.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/@ngx-wordpress/core)
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
-## Installation
 
-Install it with npm
+## Overview
 
-`npm install --save ngx-wordpress`
+**@ngx-wordpress** is a store for WordPress Rest API, it provides a complete API system for WordPress including CRUD operations, lists and pagination, JWT authentication, caching.
 
 
-## Getting started
+## Features
 
-Import **WordpressModule** in the root module
+* Easy of access using decorators
+* Based on RxJS Observables
+* Ready for template usage using state observables
+* Collection pagination
+* JWT Authentication
+* Caching support
+* Error handling support
+* Universal support
 
-```ts
-import { WordPressModule } from 'ngx-wordpress';
+## Issues
 
-@NgModule({
-imports: [
-    // ...
-    WordPressModule.forRoot('https://example.com')
-  ]
-})
-```
-Now the module points to your WordPress site.
+If you identify any errors in this module or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-wordpress/issues).
 
+## Author
+
+ **[Murhaf Sousli](http://murhafsousli.com)**
+
+- [github/murhafsousli](https://github.com/MurhafSousli)
+- [twitter/murhafsousli](https://twitter.com/MurhafSousli)
