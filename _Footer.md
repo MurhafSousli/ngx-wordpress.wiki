@@ -1,7 +1,3 @@
-### Issues
-
-If you identify any errors in the library, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-wordpress/issues). I am excited to see what the community thinks of this project, and I would love your input!
-
-### Contribution
-
-If you are interested in contributing to this project, please check the [contribution chapter](https://github.com/MurhafSousli/ngx-wordpress/wiki/Contribution)
+<div style="display: inline-flex; justify-content: center; width: 100%; text-align: center; margin: auto">
+<a href="https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API">API Documentation</a> - <a href="https://stackblitz.com/edit/ngx-wordpress" rel="nofollow">Stackblitz template </a>
+</div>
