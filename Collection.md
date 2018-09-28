@@ -24,6 +24,9 @@ Get a list of posts
   </div>
 </div>
 ```
+
+Here we subscribed to `posts.state | async` in the template, and got back a state `{ data, loading, pagination, error }`
+
 ```ts
 import { Component } from '@angular/core';
 import { WpCollection, WpCollectionRef } from '@ngx-wordpress/core';
@@ -37,7 +40,7 @@ export class CollectionPageComponent {
   @WpCollection('posts')
   posts: WpCollectionRef;
 
-  getPosts() {
+  ngOnInit() {
     // Fetch the data from WP API
     this.posts.get().subscribe();
   }
