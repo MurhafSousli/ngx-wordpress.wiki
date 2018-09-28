@@ -16,7 +16,7 @@ Get a list of posts
 
   <span *ngIf="state.loading" class="spinner">Loading...</span>
     
-  <span *ngIf="state.error" class="error">{{state.error.message}}</span>
+  <span *ngIf="state.error" class="error">{{ state.error.message }}</span>
         
   <div *ngIf="state.data" class="post">
      <div class="post-title">{{ state.data.title }}</div>
