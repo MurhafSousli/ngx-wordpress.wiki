@@ -1,4 +1,4 @@
-Use `@WpCollection` decorator whenever you want to get a list of data (posts, categories, tags, users ...etc), use the 
+Use `@WpCollection` decorator whenever you want to get a list of data (posts, categories, tags, users ...etc)
 
 ## WpCollection Decorator
 
