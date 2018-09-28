@@ -1,4 +1,5 @@
-1. [Installation](https://github.com/MurhafSousli/ngx-wordpress/wiki)
+1. [Home](https://github.com/MurhafSousli/ngx-wordpress/wiki)
+2. [Getting Started](https://github.com/MurhafSousli/ngx-wordpress/wiki/Getting-started)
 2. [Getting Data](https://github.com/MurhafSousli/ngx-wordpress/wiki/Getting-data)
 
    - [Collection Directive](https://github.com/MurhafSousli/ngx-wordpress/wiki/Collection-directive)
