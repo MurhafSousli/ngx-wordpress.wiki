@@ -40,7 +40,7 @@ export class SinglePostPageComponent {
 }
 ```
 
-## WP Model API
+## WpModel API
 
 | Name                       | Description                                                            |
 | -------------------------- | ---------------------------------------------------------------------- |
