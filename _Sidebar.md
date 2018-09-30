@@ -4,5 +4,6 @@
 4. [Model](https://github.com/MurhafSousli/ngx-wordpress/wiki/Model)
 5. [Query](https://github.com/MurhafSousli/ngx-wordpress/wiki/Query)
 6. [Authentication](https://github.com/MurhafSousli/ngx-wordpress/wiki/Authentication)
-7. [Photon](https://github.com/MurhafSousli/ngx-wordpress/wiki/Photon)
-8. [Filters](https://github.com/MurhafSousli/ngx-wordpress/wiki/Filters)
+7. [JWT Options](https://github.com/MurhafSousli/ngx-wordpress/wiki/JWT-Options)
+8. [Photon](https://github.com/MurhafSousli/ngx-wordpress/wiki/Photon)
+9. [Filters](https://github.com/MurhafSousli/ngx-wordpress/wiki/Filters)
