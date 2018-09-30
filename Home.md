@@ -6,7 +6,7 @@
 [![npm](https://img.shields.io/npm/v/@ngx-wordpress/core.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/@ngx-wordpress/core)
 [![Travis branch](https://travis-ci.org/MurhafSousli/ngx-wordpress.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-wordpress)
 [![npm](https://img.shields.io/npm/dt/@ngx-wordpress/core.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/@ngx-wordpress/core)
-[![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
+[![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](https://github.com/MurhafSousli/ngx-wordpress/blob/master/LICENSE)
 
 
 ## Overview
