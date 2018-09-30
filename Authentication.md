@@ -23,7 +23,7 @@ export class AuthPageComponent {
 
 | Name                           | Description                                  |
 | ------------------------------ | -------------------------------------------- |
-| **state**                      | *Stream that emits collection state*         |
+| **state**                      | *Stream that emits auth state*               |
 | **loggedIn**                   | *Stream that emits the logged in state*      |
 | **user**                       | *Stream that emits the logged in user data*  |
 | **loading**                    | *Stream that emits auth loading state*       |
