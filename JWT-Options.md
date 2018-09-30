@@ -4,6 +4,8 @@
 
 The default token storage is `localStorage`, but this can be changed by setting your own token's getter, setter and remover functions.
 
+Each function must return either an `Observable<string | null>` or a `Promise<string | null>`
+
 ### Custom token getter function example
 
 ```ts
