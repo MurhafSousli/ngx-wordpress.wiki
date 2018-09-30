@@ -1,19 +1,20 @@
-### Basic Authentication
-
-Install and activate [Basic-Auth Plugin](https://github.com/WP-API/Basic-Auth)
-
 ```ts
-this.wpService.auth().basic('username', 'password')
-  .subscribe((user: WpUser) => {
-     // ...
-  });
-```
+import { WpAuth, WpAuthRef } from '@ngx-wordpress/core';
 
-### Cookies Authentication
+@Component({
+  selector: 'app-auth-page'
+})
+export class AuthPageComponent {
 
-```ts
-this.wpService.auth().cookies()
-  .subscribe((user: WpUser) => {
-     // ...
-  });
+  @WpAuth()
+  auth: WpAuthRef;
+
+  signIn(username: string, password: string) {
+    this.auth.signIn(username, password).subscribe();
+  }
+
+  signOut() {
+    this.auth.signOut().subscribe();
+  }
+}
 ```
