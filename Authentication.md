@@ -18,3 +18,16 @@ export class AuthPageComponent {
   }
 }
 ```
+
+## WpAuth API
+
+| Name                           | Description                                  |
+| ------------------------------ | -------------------------------------------- |
+| **state**                      | *Stream that emits collection state*         |
+| **loggedIn**                   | *Stream that emits the logged in state*      |
+| **user**                       | *Stream that emits the logged in user data*  |
+| **loading**                    | *Stream that emits auth loading state*       |
+| **error**                      | *Stream that emits auth errors*              |
+| **signIn(username, password)** | *Sign in*                                    |
+| **signOut()**                  | *Sign out*                                   |
+| **validateToken()**            | *Check if token still works on the server*   | 
