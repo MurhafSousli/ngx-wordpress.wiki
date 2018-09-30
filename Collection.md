@@ -60,7 +60,7 @@ Alternatively, you can subscribe to each state property individually
 </div>
 ```
 
-## WP Collection API
+## WpCollection API
 
 | Name                       | Description                                                            |
 | -------------------------- | ---------------------------------------------------------------------- |
