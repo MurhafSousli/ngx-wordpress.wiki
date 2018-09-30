@@ -17,9 +17,9 @@
 ## Features
 
 * Easy of access using decorators
-* Based on RxJS Observables
-* Ready for template usage using state observables
+* Based on RxJS observables
 * Collection pagination
+* CRUD operations
 * JWT Authentication
 * Caching support
 * Error handling support
