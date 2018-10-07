@@ -27,7 +27,7 @@
 
 ## Support
 
-Please give **NgxGallery** a :star: 
+Please give **NgxWordpress** a :star: 
 
 [![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
 
