@@ -28,7 +28,7 @@ export class AuthPageComponent {
 }
 ```
 
-## WpAuth API
+## WpAuthRef API
 
 | Name                           | Description                                  |
 | ------------------------------ | -------------------------------------------- |
